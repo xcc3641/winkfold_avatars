@@ -1,0 +1,120 @@
+{
+  "name": "@winkfold/avatars",
+  "version": "2.0.0",
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "description": "Drop-in animated, interactive, deterministic SVG avatars for React, RSC, Web Components, and the web. A modern replacement for boring-avatars.",
+  "keywords": [
+    "avatar",
+    "avatars",
+    "react",
+    "nextjs",
+    "react-server-components",
+    "rsc",
+    "web-component",
+    "svg",
+    "svg-avatar",
+    "animated",
+    "boring-avatars",
+    "dicebear-alternative",
+    "avatar-generator",
+    "avatar-api",
+    "deterministic",
+    "zero-dependency",
+    "typescript",
+    "astro",
+    "vue",
+    "svelte",
+    "tailwind",
+    "profile",
+    "ui"
+  ],
+  "license": "MIT",
+  "homepage": "https://winkfold.akoder.xyz",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/adityakodez/winkfold.git",
+    "directory": "packages/avatars"
+  },
+  "bugs": {
+    "url": "https://github.com/adityakodez/winkfold/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "type": "module",
+  "sideEffects": [
+    "./dist/web/register.js",
+    "./dist/styles.css",
+    "./dist/styles/*.css"
+  ],
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./server": {
+      "types": "./dist/server.d.ts",
+      "import": "./dist/server.js"
+    },
+    "./core": {
+      "types": "./dist/core.d.ts",
+      "import": "./dist/core.js"
+    },
+    "./web": {
+      "types": "./dist/web.d.ts",
+      "import": "./dist/web.js"
+    },
+    "./web/register": {
+      "types": "./dist/web/register.d.ts",
+      "import": "./dist/web/register.js"
+    },
+    "./doodles": {
+      "types": "./dist/doodles.d.ts",
+      "import": "./dist/doodles.js"
+    },
+    "./blocks": {
+      "types": "./dist/blocks.d.ts",
+      "import": "./dist/blocks.js"
+    },
+    "./profiles": {
+      "types": "./dist/profiles.d.ts",
+      "import": "./dist/profiles.js"
+    },
+    "./bloom": {
+      "types": "./dist/bloom.d.ts",
+      "import": "./dist/bloom.js"
+    },
+    "./styles.css": "./dist/styles.css",
+    "./styles/*": "./dist/styles/*",
+    "./catalog": "./catalog.json",
+    "./package.json": "./package.json"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
+  "scripts": {
+    "compile:art": "node scripts/compile-art.mjs",
+    "build:styles": "node scripts/build-styles.mjs",
+    "build": "node scripts/compile-art.mjs && tsc -p tsconfig.json && node scripts/build-styles.mjs",
+    "prepublishOnly": "npm run build && npm test",
+    "test": "node scripts/verify.mjs"
+  },
+  "files": [
+    "dist",
+    "catalog.json",
+    "README.md",
+    "LICENSE",
+    "NOTICE"
+  ]
+}
