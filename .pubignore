@@ -1,0 +1,14 @@
+# Build artifacts
+build/
+.dart_tool/
+/pubspec.lock
+*.iml
+.idea/
+.DS_Store
+
+# Upstream reference sources and comparison renders stay out of the package
+ref/
+tool/compare/out/
+tool/compare/node_modules/
+tool/banner/out/
+doc/
